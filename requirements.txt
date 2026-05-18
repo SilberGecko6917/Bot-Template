@@ -1,0 +1,2 @@
+py-cord @ git+https://github.com/Pycord-Development/pycord
+ezcord @ git+https://github.com/tibue99/ezcord
