@@ -1,0 +1,20 @@
+[environment]
+python-version = "3.14"
+
+[rules]
+unresolved-import = "ignore"
+invalid-argument-type = "ignore"
+possibly-missing-attribute = "ignore"
+unknown-argument = "ignore"
+unsupported-base = "ignore"
+invalid-assignment = "ignore"
+no-matching-overload = "ignore"
+unresolved-attribute = "ignore"
+not-iterable = "ignore"
+
+# select classes
+not-subscriptable = "ignore"
+unsupported-operator = "ignore"
+
+# warns
+deprecated = "warn"
