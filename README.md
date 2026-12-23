@@ -43,7 +43,7 @@ Each supported Python version has its own branch. `main` uses Python 3.14.
 
 | Path             | Content                                                      |
 |------------------|--------------------------------------------------------------|
-| `cogs/`          | Commands and events, every file in here is loaded on startup |
+| `cogs/`          | Commands and events, files starting with `_` are not loaded  |
 | `utils/bot.py`   | Bot settings (intents, language, status)                     |
 | `lang/`          | Translations for messages                                    |
 | `lang/commands/` | Translations for command names and descriptions              |

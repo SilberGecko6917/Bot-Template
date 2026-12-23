@@ -1,8 +1,7 @@
 from pathlib import Path
 
-import yaml
-
 # import ezcord
+import yaml
 
 LANG_DIR = Path(__file__).parent.parent / "lang"
 
