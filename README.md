@@ -49,3 +49,7 @@ pip install -r requirements-dev.txt
 prek install          # run all checks before each commit
 prek run --all-files  # run all checks now
 ```
+
+## License
+
+[MIT](LICENSE)
