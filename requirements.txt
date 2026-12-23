@@ -1,2 +1,2 @@
-py-cord @ git+https://github.com/Pycord-Development/pycord
-ezcord @ git+https://github.com/tibue99/ezcord
+py-cord==2.8.1
+ezcord==0.8.0

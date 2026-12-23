@@ -6,24 +6,28 @@ repos:
       - id: end-of-file-fixer
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.15.12
+    rev: v0.17.8
     hooks:
       - id: ruff-check
       - id: ruff-format
 
-  # Still waiting for an official pre-commit hook for ty: https://github.com/astral-sh/ty/issues/269
+  # The official ty hook needs a pyproject.toml to find the dependencies, so they are listed here.
+  # Keep the versions in sync with requirements.txt and requirements-dev.txt.
   - repo: local
     hooks:
       - id: ty-check
         name: ty-check
         language: python
         entry: ty check
+        types_or: [ python, pyi ]
         pass_filenames: false
-        args: [ --python=.venv/ ]
-        additional_dependencies: [ ty ]
+        additional_dependencies:
+          - ty==1.5.0
+          - py-cord==2.8.1
+          - ezcord==0.8.0
 
   - repo: https://github.com/DanielNoord/pydocstringformatter
-    rev: v0.7.5
+    rev: v1.0.1
     hooks:
       - id: pydocstringformatter
         args:
