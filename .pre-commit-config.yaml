@@ -23,7 +23,7 @@ repos:
         pass_filenames: false
         additional_dependencies:
           - ty==1.5.0
-          - py-cord==2.8.1
+          - py-cord @ git+https://github.com/Pycord-Development/pycord@777bc23ccc8d000cf56248726e25bfa0dc61c49f
           - ezcord==0.8.0
 
   - repo: https://github.com/DanielNoord/pydocstringformatter
