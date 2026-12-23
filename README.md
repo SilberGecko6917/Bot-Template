@@ -16,7 +16,16 @@ Each supported Python version has its own branch. `main` uses Python 3.14.
 
 ## Setup
 
-1. Create a virtual environment and install the dependencies:
+1. Clone the branch for your Python version. When using GitHub's **Use this template** button, select
+   **Include all branches** if you need a branch other than `main`.
+
+   ```sh
+   git clone -b python-3.14 https://github.com/SilberGecko6917/Bot-Template.git
+   cd Bot-Template
+   ```
+
+2. Create a virtual environment with the same Python version and install the dependencies. Python 3.15
+   also needs [Git](https://git-scm.com) for this step.
 
    ```sh
    python -m venv .venv
@@ -24,11 +33,11 @@ Each supported Python version has its own branch. `main` uses Python 3.14.
    pip install -r requirements.txt
    ```
 
-2. Copy `.env.example` to `.env` and insert your bot token. `ERROR_WEBHOOK_URL` is optional. Error
+3. Copy `.env.example` to `.env` and insert your bot token. `ERROR_WEBHOOK_URL` is optional. Error
    reports contain tracebacks and user names, so use a private channel.
-3. Enable all **Privileged Gateway Intents** for your bot in the
+4. Enable all **Privileged Gateway Intents** for your bot in the
    [Discord Developer Portal](https://discord.com/developers/applications).
-4. Start the bot with `python main.py`.
+5. Start the bot with `python main.py`.
 
 ## Structure
 
